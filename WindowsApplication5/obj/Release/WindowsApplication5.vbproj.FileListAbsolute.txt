@@ -1,0 +1,11 @@
+C:\Users\pc\Documents\Visual Studio 2015\Projects\WindowsApplication5\WindowsApplication5\bin\Release\WindowsApplication5.exe.config
+C:\Users\pc\Documents\Visual Studio 2015\Projects\WindowsApplication5\WindowsApplication5\bin\Release\WindowsApplication5.exe
+C:\Users\pc\Documents\Visual Studio 2015\Projects\WindowsApplication5\WindowsApplication5\bin\Release\WindowsApplication5.pdb
+C:\Users\pc\Documents\Visual Studio 2015\Projects\WindowsApplication5\WindowsApplication5\bin\Release\WindowsApplication5.xml
+C:\Users\pc\Documents\Visual Studio 2015\Projects\WindowsApplication5\WindowsApplication5\obj\Release\WindowsApplication5.vbprojResolveAssemblyReference.cache
+C:\Users\pc\Documents\Visual Studio 2015\Projects\WindowsApplication5\WindowsApplication5\obj\Release\WindowsApplication5.Form1.resources
+C:\Users\pc\Documents\Visual Studio 2015\Projects\WindowsApplication5\WindowsApplication5\obj\Release\WindowsApplication5.Resources.resources
+C:\Users\pc\Documents\Visual Studio 2015\Projects\WindowsApplication5\WindowsApplication5\obj\Release\WindowsApplication5.vbproj.GenerateResource.Cache
+C:\Users\pc\Documents\Visual Studio 2015\Projects\WindowsApplication5\WindowsApplication5\obj\Release\WindowsApplication5.exe
+C:\Users\pc\Documents\Visual Studio 2015\Projects\WindowsApplication5\WindowsApplication5\obj\Release\WindowsApplication5.xml
+C:\Users\pc\Documents\Visual Studio 2015\Projects\WindowsApplication5\WindowsApplication5\obj\Release\WindowsApplication5.pdb
